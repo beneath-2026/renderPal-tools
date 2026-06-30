@@ -1,0 +1,14 @@
+# Runtime log produced by rp_hangcheck.py
+rp_hangcheck.log
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
